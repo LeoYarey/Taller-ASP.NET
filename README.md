@@ -1,52 +1,56 @@
-Taller ASP.NET
+Sistema de Gestión de Tareas
 
--Caracteristicas principales-
+Aplicación web robusta construida con ASP.NET Core MVC para la gestión eficiente de tareas personales. Este proyecto implementa un sistema seguro donde cada usuario administra su propia información de forma aislada.
 
-    Aplicación web construida con ASP-NET Core MVC.
-    Autenticación de usuarios (cada usuario accede a su cuenta).
-    Gestión de listas de tareas personalizadas por usuario.
-    Funcionalidades CRUD:
-    Crear nuevas tareas.
-    Leer y visualizar tareas.
-    Actualizar tareas existentes.
-    Eliminar tareas.
-    Filtrado por prioridad y orden para organizar las tareas.
----------------------------------------------------------------------
--Instrucciones para ejecutar el proyecto-
-1.- Clonar repositorio
+## Características Principales
+* Autenticación Segura: Sistema de registro e inicio de sesión. Cada usuario tiene acceso exclusivo y privado a sus propias tareas (aislamiento de datos).
+* Gestión de Tareas:
+    * Crear: Agrega nuevas tareas pendientes.
+    * Leer: Visualiza el listado completo de actividades.
+    * Actualizar: Modifica el contenido o estado de las tareas.
+    * Eliminar: Borra tareas que ya no son necesarias.
+* Organización Avanzada: Herramientas de filtrado por niveles de prioridad y ordenamiento para mejorar la productividad.
+* Interfaz MVC: Arquitectura limpia separando Modelos, Vistas y Controladores.
 
-       git clone
+## Tecnologías Utilizadas
 
-2.- Abrir el proyecto
-Abre la solución en Visual Studio.
+* Framework: ASP.NET Core MVC
+* Lenguaje: C#
+* ORM: Entity Framework Core
+* Base de Datos: SQL Server (o la que estés usando, ej. SQLite)
+* Autenticación: ASP.NET Core Identity
 
-3.- Configurar la base de datos.
-Actualiza la cadena de conexion appsetings.json segun su entorno
-Ejecuta alas migraciones:
-    
+## Instalación y Ejecución
+
+Sigue estos pasos para ejecutar el proyecto localmente:
+
+1.  Clonar el repositorio:
+    ```bash
+    git clone <URL_DEL_REPOSITORIO>
+    ```
+2.  Restaurar dependencias:
+    Navega a la carpeta del proyecto y ejecuta:
+    ```bash
+    dotnet restore
+    ```
+3.  Configurar Base de Datos:
+    Aplica las migraciones para crear la estructura de la base de datos:
+    ```bash
     dotnet ef database update
-
-4.- Ejecuta la aplicación
-
-
+    ```
+4.  Ejecutar la aplicación:
+    ```bash
     dotnet run
+    ```
+    La aplicación estará disponible en `https://localhost:5001` o `http://localhost:5000`.
 
----------------------------------------------------------------------
-Tecnologias utilizadas 
--ASP.NET Core 7.0
--Entity Framework Code
--SQLite
--Bootstrap para diseño responsivo
+## Uso
 
----------------------------------------------------------------------
+1.  Registra un nuevo usuario en la opción **"Register"**.
+2.  Inicia sesión con tus credenciales.
+3.  Comienza a crear tareas asignando prioridades.
+4.  Usa los filtros en la parte superior de la lista para organizar tu vista.
 
-Estructura del proyecto.
 
-            Taller ASP.NET Core/
-            │
-            ├── Controllers/        # Controladores MVC
-            ├── Models/             # Modelos de datos
-            ├── Views/              # Vistas Razor
-            ├── wwwroot/            # Recursos estáticos (CSS, JS)
             ├── appsettings.json    # Configuración
             └── README.md           # Documentación del proyecto
